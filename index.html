@@ -632,7 +632,7 @@ body.light .heroface{width:30vw;opacity:1}
 .heroface img{object-position:80% 42%;filter:saturate(.82) contrast(1.03) brightness(.9)}
 .heroface:before{background:linear-gradient(90deg,transparent 0%,transparent 40%,rgba(6,16,42,.5) 75%,rgba(6,16,42,.85)),linear-gradient(160deg,rgba(40,70,150,.28),transparent 60%)}
 
-/* Keisha as a soft oval behind the hero copy — text stays exactly where it was */
+
 @media (min-width:821px){
  .scene{left:6vw!important;max-width:min(500px,40vw)!important}
  .heroface{left:1vw;top:14vh;bottom:auto;width:34vw;height:72vh;opacity:.5;
@@ -666,21 +666,21 @@ body.light #herovid{opacity:.35;mix-blend-mode:multiply;filter:saturate(.8) brig
 #herovid{mix-blend-mode:normal!important;transform:none!important;opacity:.32;will-change:auto}
 body.light #herovid{mix-blend-mode:normal!important;filter:none!important;opacity:.22}
 
-/* bottom-left collage: Carter and Warnock fade in behind Keisha */
+
 @media (min-width:821px){
- .heroface.hf-carter{left:-1vw;bottom:24vh;width:24vw;height:44vh;opacity:.55}
- .heroface.hf-carter img{object-position:63% 26%}
- .heroface.hf-warnock{left:17vw;bottom:-6vh;width:24vw;height:44vh;opacity:.45}
- .heroface.hf-warnock img{object-position:74% 28%}
- .heroface:not(.hf-carter):not(.hf-warnock){z-index:1}
- .hf-carter,.hf-warnock{z-index:0}
- body.light .heroface.hf-carter,body.light .heroface.hf-warnock{width:22vw;opacity:.35}
+ .heroface.hf-a{left:-1vw;bottom:24vh;width:24vw;height:44vh;opacity:.55}
+ .heroface.hf-a img{object-position:63% 26%}
+ .heroface.hf-b{left:17vw;bottom:-6vh;width:24vw;height:44vh;opacity:.45}
+ .heroface.hf-b img{object-position:74% 28%}
+ .heroface:not(.hf-a):not(.hf-b){z-index:1}
+ .hf-a,.hf-b{z-index:0}
+ body.light .heroface.hf-a,body.light .heroface.hf-b{width:22vw;opacity:.35}
 }
 
 @media (min-width:821px){
- .heroface.hf-carter{left:-6vw;bottom:-7vh;width:25vw;height:48vh;opacity:.5}
- .heroface:not(.hf-carter):not(.hf-warnock){left:9vw}
- .heroface.hf-warnock{left:25vw;bottom:-7vh;width:24vw;height:46vh;opacity:.48}
+ .heroface.hf-a{left:-6vw;bottom:-7vh;width:25vw;height:48vh;opacity:.5}
+ .heroface:not(.hf-a):not(.hf-b){left:9vw}
+ .heroface.hf-b{left:25vw;bottom:-7vh;width:24vw;height:46vh;opacity:.48}
 }
 
 /* leaving a county: hero copy and photos wait until the panel has slid away, then fade back */
@@ -689,9 +689,9 @@ body.closing .scene,body.closing .qr,body.closing .dots,body.closing .heroface,b
 @media (max-width:820px){
  .heroface{display:block;top:auto!important;bottom:0!important;height:30vh!important;width:46vw!important;opacity:.3!important;z-index:0!important;
   -webkit-mask-image:radial-gradient(50% 55% at 50% 60%,#000 35%,transparent 100%)!important;mask-image:radial-gradient(50% 55% at 50% 60%,#000 35%,transparent 100%)!important}
- .heroface.hf-carter{left:-6vw!important}
- .heroface:not(.hf-carter):not(.hf-warnock){left:27vw!important;opacity:.36!important}
- .heroface.hf-warnock{left:60vw!important}
+ .heroface.hf-a{left:-6vw!important}
+ .heroface:not(.hf-a):not(.hf-b){left:27vw!important;opacity:.36!important}
+ .heroface.hf-b{left:60vw!important}
  .heroface img{object-fit:cover}
 }
 @media (max-width:820px){#vx.vx-wrap{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;overflow-y:auto!important;gap:26px;padding:84px 20px 60px!important}
